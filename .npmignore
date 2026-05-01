@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+
+# Tests
+test/
+tests/
+coverage/
+.nyc_output/
+test-results/
+
+# Examples and docs are kept out of the npm package by default
+examples/
+docs/
+cmd.md
+
+# Local development
+.env
+.env.*
+!.env.example
+
+# Runtime data
+data/
+*.wal
+*.db
+*.sqlite
+*.sqlite3
+
+# Build and cache
+dist/
+build/
+.cache/
+.vite/
+.vix/
+tmp/
+temp/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# GitHub / CI
+.github/
+
+# Local package archives
+*.tgz

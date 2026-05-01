@@ -1,0 +1,50 @@
+{
+  "name": "@softadastra/sdk",
+  "version": "0.1.0",
+  "description": "JavaScript SDK for building local-first applications with Softadastra.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "test:watch": "node --test --watch",
+    "examples:local-store": "node examples/01-local-store.js",
+    "examples:persistent-store": "node examples/02-persistent-store.js",
+    "examples:remove-value": "node examples/03-remove-value.js",
+    "examples:basic-sync": "node examples/04-basic-sync.js",
+    "examples:tcp-peer-sync": "node examples/05-tcp-peer-sync.js",
+    "examples:discovery": "node examples/06-discovery.js",
+    "examples:node-metadata": "node examples/07-node-metadata.js"
+  },
+  "keywords": [
+    "softadastra",
+    "sdk",
+    "local-first",
+    "offline-first",
+    "sync",
+    "wal",
+    "store",
+    "p2p"
+  ],
+  "author": "Gaspard Kirira",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/softadastra/sdk-js#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/softadastra/sdk-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/softadastra/sdk-js/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
