@@ -1,77 +1,61 @@
-# =====================================================
-# 🧱 ivi.php Framework – Git Ignore Rules
-# =====================================================
+# Dependencies
+node_modules/
 
-cmd.md
-.vscode/
-.git/
-public/images/
-public/vendor/
-public/.well-known/
-request.log
+# Package managers
+.pnpm-store/
+.yarn/
+.yarn-cache/
+.npm/
 
-# =====================================================
-# 🧩 OS
-# =====================================================
+# Build outputs
+dist/
+build/
+coverage/
+.nyc_output/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Runtime data
+data/
+*.wal
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache
+.cache/
+.vite/
+.vix/
+tmp/
+temp/
+
+# OS files
 .DS_Store
 Thumbs.db
 
-# =====================================================
-# 🧰 Editors / IDE
-# =====================================================
-.idea/
+# IDE / editors
 .vscode/
+.idea/
 *.swp
+*.swo
 
-# =====================================================
-# 🐘 PHP / Composer
-# =====================================================
-vendor/
-composer.phar
-# Garder composer.lock versionné (important pour reproductibilité)
+# Tests
+test-results/
 
-# =====================================================
-# 🧾 Logs / Cache / Tests
-# =====================================================
-*.log
-logs/
-storage/
-cache/
-tmp/
-coverage/
-.phpunit.result.cache
+# TypeScript / JS tooling
+*.tsbuildinfo
 
-# =====================================================
-# 🔐 Environment & Secrets
-# =====================================================
-.env
-.env.local
-.env.staging
-.env.production
-.env.*          # ignore tous les autres .env custom
-!*.env.example   # <— ✅ conserve .env.example dans le repo
-
-*.pem
-*.key
-*.p12
-*.keystore
-*.jks
-*.crt
-*.der
-
-# =====================================================
-# 📊 Reports
-# =====================================================
-gitleaks-report.json
-
-# =====================================================
-# 🌐 Frontend / Node / Build
-# =====================================================
-node_modules/
-dist/
-build/
-.phpunit.cache
-
-# public/modules
-public/modules/*
-!public/modules/.gitignore
+# Local npm package archives
+*.tgz
+cmd.md
